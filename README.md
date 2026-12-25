@@ -2,6 +2,8 @@
 
 A pharmacy inventory, prescription, and sales management web application for Ugandan pharmacies, built on **ASP.NET Core MVC + Entity Framework Core + SQLite**. The system runs on a single laptop with one command. EF migrations and seed data apply automatically on first start, so a fresh clone boots straight into a working UI with three pre-seeded test accounts ready to sign in.
 
+![MediStock screen](docs/screenshots/medistock.jpg)
+
 ---
 
 ## Getting started
@@ -10,7 +12,7 @@ A pharmacy inventory, prescription, and sales management web application for Uga
 # Prerequisites: .NET SDK installed (https://dotnet.microsoft.com/download)
 
 # 1. Clone
-git clone https://github.com/tf254430-max/medistock.git
+git clone https://github.com/TinkaFahadMartial/medistock.git
 cd medistock
 
 # 2. Run (restores packages on first run; ~60 seconds)
@@ -26,6 +28,8 @@ dotnet run --project src/MediStock.Web
 ```
 
 ## Pre-seeded test accounts
+
+Demo accounts for running the project on your own computer.
 
 | Role        | Email                          | Password   |
 |-------------|--------------------------------|------------|
@@ -53,10 +57,4 @@ ASP.NET Core, EF Core, SQLite, ASP.NET Core Identity, QuestPDF, Serilog, Bootstr
 
 ## Author
 
-```
-Tinka Fahad
-Registration No: 254430
-BSc Data Science and AI — Year 2 Semester 1
-Cavendish University Uganda — ASP.NET Core & C# Module
-Academic Year 2025/2026
-```
+[Tinka Fahad](https://tinkafahadmartial.github.io), founder of [Tinka](https://tinkataxi.com). Built for the ASP.NET Core and C# module, BSc Data Science and AI, Cavendish University Uganda.
